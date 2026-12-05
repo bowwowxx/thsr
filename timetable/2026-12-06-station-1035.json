@@ -1,6 +1,6 @@
 [
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -26,11 +26,11 @@
     },
     "ArrivalTime": "06:23",
     "DepartureTime": "06:24",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -56,11 +56,11 @@
     },
     "ArrivalTime": "07:10",
     "DepartureTime": "07:12",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -86,41 +86,11 @@
     },
     "ArrivalTime": "07:12",
     "DepartureTime": "07:13",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
-    "StationID": "1035",
-    "StationName": {
-      "Zh_tw": "苗栗",
-      "En": "苗栗",
-      "Ja": "苗栗",
-      "Ko": "苗栗"
-    },
-    "TrainNo": "1510",
-    "Direction": 1,
-    "StartingStationID": "1040",
-    "StartingStationName": {
-      "Zh_tw": "台中",
-      "En": "台中",
-      "Ja": "台中",
-      "Ko": "台中"
-    },
-    "EndingStationID": "0990",
-    "EndingStationName": {
-      "Zh_tw": "南港",
-      "En": "南港",
-      "Ja": "南港",
-      "Ko": "南港"
-    },
-    "ArrivalTime": "07:30",
-    "DepartureTime": "07:31",
-    "UpdateTime": "2026-12-05",
-    "VersionID": 1
-  },
-  {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -146,11 +116,11 @@
     },
     "ArrivalTime": "07:44",
     "DepartureTime": "07:45",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -176,71 +146,11 @@
     },
     "ArrivalTime": "07:57",
     "DepartureTime": "07:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
-    "StationID": "1035",
-    "StationName": {
-      "Zh_tw": "苗栗",
-      "En": "苗栗",
-      "Ja": "苗栗",
-      "Ko": "苗栗"
-    },
-    "TrainNo": "1514",
-    "Direction": 1,
-    "StartingStationID": "1040",
-    "StartingStationName": {
-      "Zh_tw": "台中",
-      "En": "台中",
-      "Ja": "台中",
-      "Ko": "台中"
-    },
-    "EndingStationID": "0990",
-    "EndingStationName": {
-      "Zh_tw": "南港",
-      "En": "南港",
-      "Ja": "南港",
-      "Ko": "南港"
-    },
-    "ArrivalTime": "08:22",
-    "DepartureTime": "08:24",
-    "UpdateTime": "2026-12-05",
-    "VersionID": 1
-  },
-  {
-    "TrainDate": "2026-12-05",
-    "StationID": "1035",
-    "StationName": {
-      "Zh_tw": "苗栗",
-      "En": "苗栗",
-      "Ja": "苗栗",
-      "Ko": "苗栗"
-    },
-    "TrainNo": "1505",
-    "Direction": 0,
-    "StartingStationID": "0990",
-    "StartingStationName": {
-      "Zh_tw": "南港",
-      "En": "南港",
-      "Ja": "南港",
-      "Ko": "南港"
-    },
-    "EndingStationID": "1040",
-    "EndingStationName": {
-      "Zh_tw": "台中",
-      "En": "台中",
-      "Ja": "台中",
-      "Ko": "台中"
-    },
-    "ArrivalTime": "08:23",
-    "DepartureTime": "08:25",
-    "UpdateTime": "2026-12-05",
-    "VersionID": 1
-  },
-  {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -266,11 +176,11 @@
     },
     "ArrivalTime": "08:54",
     "DepartureTime": "08:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -296,41 +206,11 @@
     },
     "ArrivalTime": "08:57",
     "DepartureTime": "08:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
-    "StationID": "1035",
-    "StationName": {
-      "Zh_tw": "苗栗",
-      "En": "苗栗",
-      "Ja": "苗栗",
-      "Ko": "苗栗"
-    },
-    "TrainNo": "1509",
-    "Direction": 0,
-    "StartingStationID": "0990",
-    "StartingStationName": {
-      "Zh_tw": "南港",
-      "En": "南港",
-      "Ja": "南港",
-      "Ko": "南港"
-    },
-    "EndingStationID": "1040",
-    "EndingStationName": {
-      "Zh_tw": "台中",
-      "En": "台中",
-      "Ja": "台中",
-      "Ko": "台中"
-    },
-    "ArrivalTime": "09:23",
-    "DepartureTime": "09:25",
-    "UpdateTime": "2026-12-05",
-    "VersionID": 1
-  },
-  {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -356,11 +236,11 @@
     },
     "ArrivalTime": "09:54",
     "DepartureTime": "09:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -386,71 +266,11 @@
     },
     "ArrivalTime": "09:57",
     "DepartureTime": "09:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
-    "StationID": "1035",
-    "StationName": {
-      "Zh_tw": "苗栗",
-      "En": "苗栗",
-      "Ja": "苗栗",
-      "Ko": "苗栗"
-    },
-    "TrainNo": "1522",
-    "Direction": 1,
-    "StartingStationID": "1040",
-    "StartingStationName": {
-      "Zh_tw": "台中",
-      "En": "台中",
-      "Ja": "台中",
-      "Ko": "台中"
-    },
-    "EndingStationID": "0990",
-    "EndingStationName": {
-      "Zh_tw": "南港",
-      "En": "南港",
-      "Ja": "南港",
-      "Ko": "南港"
-    },
-    "ArrivalTime": "10:22",
-    "DepartureTime": "10:24",
-    "UpdateTime": "2026-12-05",
-    "VersionID": 1
-  },
-  {
-    "TrainDate": "2026-12-05",
-    "StationID": "1035",
-    "StationName": {
-      "Zh_tw": "苗栗",
-      "En": "苗栗",
-      "Ja": "苗栗",
-      "Ko": "苗栗"
-    },
-    "TrainNo": "1513",
-    "Direction": 0,
-    "StartingStationID": "0990",
-    "StartingStationName": {
-      "Zh_tw": "南港",
-      "En": "南港",
-      "Ja": "南港",
-      "Ko": "南港"
-    },
-    "EndingStationID": "1040",
-    "EndingStationName": {
-      "Zh_tw": "台中",
-      "En": "台中",
-      "Ja": "台中",
-      "Ko": "台中"
-    },
-    "ArrivalTime": "10:23",
-    "DepartureTime": "10:25",
-    "UpdateTime": "2026-12-05",
-    "VersionID": 1
-  },
-  {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -476,11 +296,11 @@
     },
     "ArrivalTime": "10:54",
     "DepartureTime": "10:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -506,11 +326,11 @@
     },
     "ArrivalTime": "10:57",
     "DepartureTime": "10:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -536,11 +356,11 @@
     },
     "ArrivalTime": "11:54",
     "DepartureTime": "11:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -566,11 +386,11 @@
     },
     "ArrivalTime": "11:57",
     "DepartureTime": "11:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -578,29 +398,29 @@
       "Ja": "苗栗",
       "Ko": "苗栗"
     },
-    "TrainNo": "1521",
-    "Direction": 0,
-    "StartingStationID": "0990",
+    "TrainNo": "1530",
+    "Direction": 1,
+    "StartingStationID": "1040",
     "StartingStationName": {
-      "Zh_tw": "南港",
-      "En": "南港",
-      "Ja": "南港",
-      "Ko": "南港"
-    },
-    "EndingStationID": "1040",
-    "EndingStationName": {
       "Zh_tw": "台中",
       "En": "台中",
       "Ja": "台中",
       "Ko": "台中"
     },
-    "ArrivalTime": "12:24",
-    "DepartureTime": "12:25",
-    "UpdateTime": "2026-12-05",
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "12:23",
+    "DepartureTime": "12:24",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -626,11 +446,11 @@
     },
     "ArrivalTime": "12:54",
     "DepartureTime": "12:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -656,11 +476,41 @@
     },
     "ArrivalTime": "12:57",
     "DepartureTime": "12:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1534",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "13:22",
+    "DepartureTime": "13:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -686,11 +536,11 @@
     },
     "ArrivalTime": "13:54",
     "DepartureTime": "13:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -716,11 +566,71 @@
     },
     "ArrivalTime": "13:57",
     "DepartureTime": "13:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1538",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "14:22",
+    "DepartureTime": "14:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1529",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "14:23",
+    "DepartureTime": "14:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -746,11 +656,11 @@
     },
     "ArrivalTime": "14:54",
     "DepartureTime": "14:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -776,11 +686,71 @@
     },
     "ArrivalTime": "14:57",
     "DepartureTime": "14:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1542",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "15:22",
+    "DepartureTime": "15:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1533",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "15:23",
+    "DepartureTime": "15:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -806,11 +776,11 @@
     },
     "ArrivalTime": "15:54",
     "DepartureTime": "15:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -836,11 +806,71 @@
     },
     "ArrivalTime": "15:57",
     "DepartureTime": "15:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1546",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "16:22",
+    "DepartureTime": "16:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1537",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "16:23",
+    "DepartureTime": "16:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -866,11 +896,11 @@
     },
     "ArrivalTime": "16:54",
     "DepartureTime": "16:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -896,11 +926,71 @@
     },
     "ArrivalTime": "16:57",
     "DepartureTime": "16:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1550",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "17:22",
+    "DepartureTime": "17:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1541",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "17:23",
+    "DepartureTime": "17:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -926,11 +1016,11 @@
     },
     "ArrivalTime": "17:54",
     "DepartureTime": "17:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -956,11 +1046,71 @@
     },
     "ArrivalTime": "17:57",
     "DepartureTime": "17:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1554",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "18:22",
+    "DepartureTime": "18:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1545",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "18:23",
+    "DepartureTime": "18:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -986,11 +1136,11 @@
     },
     "ArrivalTime": "18:54",
     "DepartureTime": "18:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1016,11 +1166,71 @@
     },
     "ArrivalTime": "18:57",
     "DepartureTime": "18:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1558",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "19:22",
+    "DepartureTime": "19:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1549",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "19:23",
+    "DepartureTime": "19:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1046,11 +1256,11 @@
     },
     "ArrivalTime": "19:54",
     "DepartureTime": "19:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1076,11 +1286,71 @@
     },
     "ArrivalTime": "19:57",
     "DepartureTime": "19:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1562",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "20:22",
+    "DepartureTime": "20:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1553",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "20:23",
+    "DepartureTime": "20:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1106,11 +1376,11 @@
     },
     "ArrivalTime": "20:54",
     "DepartureTime": "20:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1136,11 +1406,71 @@
     },
     "ArrivalTime": "20:57",
     "DepartureTime": "20:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1566",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "21:22",
+    "DepartureTime": "21:24",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1557",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "21:23",
+    "DepartureTime": "21:25",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1166,11 +1496,11 @@
     },
     "ArrivalTime": "21:54",
     "DepartureTime": "21:56",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1196,11 +1526,71 @@
     },
     "ArrivalTime": "21:57",
     "DepartureTime": "21:58",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1570",
+    "Direction": 1,
+    "StartingStationID": "1040",
+    "StartingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "EndingStationID": "0990",
+    "EndingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "ArrivalTime": "22:08",
+    "DepartureTime": "22:10",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
+    "StationID": "1035",
+    "StationName": {
+      "Zh_tw": "苗栗",
+      "En": "苗栗",
+      "Ja": "苗栗",
+      "Ko": "苗栗"
+    },
+    "TrainNo": "1563",
+    "Direction": 0,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+      "Zh_tw": "南港",
+      "En": "南港",
+      "Ja": "南港",
+      "Ko": "南港"
+    },
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "台中",
+      "En": "台中",
+      "Ja": "台中",
+      "Ko": "台中"
+    },
+    "ArrivalTime": "22:50",
+    "DepartureTime": "22:52",
+    "UpdateTime": "2026-12-06",
+    "VersionID": 1
+  },
+  {
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1226,11 +1616,11 @@
     },
     "ArrivalTime": "22:53",
     "DepartureTime": "22:54",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1256,11 +1646,11 @@
     },
     "ArrivalTime": "22:59",
     "DepartureTime": "23:00",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1286,11 +1676,11 @@
     },
     "ArrivalTime": "23:11",
     "DepartureTime": "23:12",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   },
   {
-    "TrainDate": "2026-12-05",
+    "TrainDate": "2026-12-06",
     "StationID": "1035",
     "StationName": {
       "Zh_tw": "苗栗",
@@ -1316,7 +1706,7 @@
     },
     "ArrivalTime": "23:42",
     "DepartureTime": "23:43",
-    "UpdateTime": "2026-12-05",
+    "UpdateTime": "2026-12-06",
     "VersionID": 1
   }
 ]
